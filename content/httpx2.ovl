@@ -1,0 +1,10 @@
+---
+title: httpx2 overlay
+---
+<h1>Overlay httpx2 - httpx2</h1>
+<p>Supplies <a href="https://pydantic.dev/docs/httpx2/get-started/">HTTPX2</a>,
+a next-generation HTTP client for Python 3, which provides sync and async APIs,
+and support for both HTTP/1.1 and HTTP/2. It is a continuation of @httpx.</p>
+
+<p>While it can be used standalone, httpx2 is also used as a library by
+a number of other components.</p>
