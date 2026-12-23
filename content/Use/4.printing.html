@@ -107,6 +107,32 @@ override it with:</p>
 <pre>
     cupsctl ReadyPaperSizes=A4
 </pre>
+
+<h2>Creating a virtual PDF printer</h2>
+
+<p>If you don't have access to a printer, but still want to be able to
+generate or capture printable output, the you can set up a virtual
+PDF printer.</p>
+
+<p>The cups-pdf package should already be installed as part of the
+<a href="/overlay-printing.html">printing</a> overlay.</p>
+
+<p>Then log in to the CUPS web interface, go to the Administration tab,
+and press the Add Printer button. This time select the CUPS-PDF (Virtual
+PDF Printer) radio button and Continue. Give the printer a name of your
+choosing, tick the Share This Printer option if you wish to be able to
+send print jobs to this queue from over the network, and Continue.</p>
+
+<p>The next step is the crucial one. On the next screen, select Generic
+as the printer Make, and Continue. On the next screen, select the Model as
+Generic CUPS-PDF Printer (w/ options), and Add Printer.</p>
+
+<p>You can then go into Set Printer Options. The most likely thing you'll
+want to change here is the paper size.</p>
+
+<p>The queue can be used as a print destination as normal. Output PDF
+files can be found under <code>/var/spool/cups-pdf</code> in a subdirectory
+named after the submitting user.</p>
 <hr>
 <p><a href="./">Index</a>
  | <a rel="prev" href="4.ns-ldap.html">Previous Section</a>
